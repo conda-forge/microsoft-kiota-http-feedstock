@@ -1,6 +1,6 @@
 context:
   name: microsoft-kiota-http
-  version: "1.19.0"
+  version: "1.19.1"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/microsoft_kiota_http-${{ version }}.tar.gz
-  sha256: ddb806637f69119410e4efc2edd144961f354ea307d3f48b6a3dff12fee482c4
+  sha256: 2fa09e58028370128d4324296865f85d2f5fca243530c7c46b23ef3cb3b0c814
 
 build:
   noarch: python
